@@ -37,7 +37,7 @@ pip install -r requirements.txt
 
 #### 🔍 Classifier: Abnormal Well Detection
 This model classifies whether a sample is normal or abnormal based on extracted colour features.
-![Classifier Result](./data4classification/random_forest_classifier_summary.png)
+![Classifier Result](data4classification/Random_forest_classifier_summary.png)
 
 #### 📈 Regressor: Concentration Prediction
 This model predicts the concentration of MB (0–10 ppm) using the same set of features.
