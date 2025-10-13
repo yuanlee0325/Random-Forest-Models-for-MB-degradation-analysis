@@ -1,10 +1,6 @@
-# Random-Forest-Models-for-MB-degradation-analysis
-Random Forest algorithms were used to enable sample classification and concentration prediction. 
-
 # Random Forest Models for Methylene Blue Degradation Analysis
 
-* An automated HTE robotic titration using a liquid-handling robot Opentrons(OT-2) and a standard webcam enables in-situ, affordable titration analyses. 
-
+* Random Forest algorithms were used to enable sample classification and concentration prediction. 
 * Its modular design allows adaptability for materials chemsitry and integration into automated workflows, enhancing efficiency in chemical search.
 
 
