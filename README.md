@@ -32,6 +32,7 @@ conda activate data_analysis
 ```
 pip install -r requirements.txt
 ```
+---
 
 ## 📊 Model representation
 
@@ -42,6 +43,9 @@ This model classifies whether a sample is normal or abnormal based on extracted 
 #### 📈 Regressor: Concentration Prediction
 This model predicts the concentration of MB (0–10 ppm) using the same set of features.
 ![Regressor Result](data4calibration/regressor_demo.png)
+
+---
+
 ## 🛠️ Built With
 This project uses the following libraries/frameworks. 
 - [NumPy](https://numpy.org)
@@ -52,9 +56,12 @@ This project uses the following libraries/frameworks.
 - [Scikit-Learn](https://scikit-learn.org)
 - [Joblib](https://joblib.readthedocs.io/en/stable)
 
+---
+
 ## Authors
 * [Yuan Li](http://www.linkedin.com/in/yuan-li-4aba90278) (Yuan.Li@liverpool.ac.uk)
 
+---
 
 ## License
 Distributed under the Unlicense License. See `LICENSE.txt` for more information.
