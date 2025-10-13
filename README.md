@@ -41,7 +41,7 @@ This model classifies whether a sample is normal or abnormal based on extracted 
 
 #### 📈 Regressor: Concentration Prediction
 This model predicts the concentration of MB (0–10 ppm) using the same set of features.
-![Regressor Result](data4calibration/Regresoor_demo.tif)
+![Regressor Result](data4calibration/Regresoor_demo.png)
 ## 🛠️ Built With
 This project uses the following libraries/frameworks. 
 - [NumPy](https://numpy.org)
