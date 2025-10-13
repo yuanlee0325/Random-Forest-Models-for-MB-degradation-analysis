@@ -1,9 +1,19 @@
 # Random Forest Models for Methylene Blue Degradation Analysis
 
-* Random Forest algorithms were used to enable sample classification and concentration prediction. 
+This repository contains Random Forest models for analyzing methylene blue (MB) photodegradation, supporting both classification (degraded vs. non-degraded) and regression (concentration estimation) tasks based on colourimetric features extracted from experimental images.
 
+---
 
-## Requirements and Installation
+## 🚀 Features
+
+- **Classification**: Binary classification to detect abnormal wells.
+- **Regression**: Predicts MB concentration using colour features.
+- **Colourimetric Analysis**: Supports data derived from L\*, a\*, b\*, hue, and ΔE features.
+- **End-to-End Pipeline**: From data preprocessing to model evaluation and visualization.
+
+---
+
+## 📁 Installation and setup
 
 #### Clone the repo into your computer
 
@@ -23,17 +33,16 @@ conda activate data_analysis
 pip install -r requirements.txt
 ```
 
-## Model representation
+## 📊 Model representation
 
-#### Classifier
+#### 🔍 Classifier: Abnormal Well Detection
+This model classifies whether a sample is normal or abnormal based on extracted colour features.
+![Classifier Result](./data4classification/classifier_result.png)
 
+#### 📈 Regressor: Concentration Prediction
+This model predicts the concentration of MB (0–10 ppm) using the same set of features.
 
-#### Regressor
-
-
-
-## Built With
-
+## 🛠️ Built With
 This project uses the following libraries/frameworks. 
 - [NumPy](https://numpy.org)
 - [Scipy](https://www.nature.com/articles/s41592-019-0686-2)
