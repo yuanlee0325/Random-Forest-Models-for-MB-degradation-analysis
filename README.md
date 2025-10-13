@@ -1,7 +1,6 @@
 # Random Forest Models for Methylene Blue Degradation Analysis
 
 * Random Forest algorithms were used to enable sample classification and concentration prediction. 
-* Its modular design allows adaptability for materials chemsitry and integration into automated workflows, enhancing efficiency in chemical search.
 
 
 ## Requirements and Installation
