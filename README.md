@@ -8,7 +8,7 @@ This repository contains Random Forest models for analyzing methylene blue (MB) 
 
 - **Classification**: Binary classification to detect abnormal wells.
 - **Regression**: Predicts MB concentration using colour features.
-- **Colourimetric Analysis**: Supports data derived from L\*, a\*, b\*, hue, and ΔE features.
+- **Colourimetric Analysis**: Supports data derived from L, a\*, b\*, hue, and ΔE features.
 - **End-to-End Pipeline**: From data preprocessing to model evaluation and visualization.
 
 ---
